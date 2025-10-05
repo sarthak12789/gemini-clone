@@ -1,0 +1,167 @@
+
+ html{
+  padding:0;
+  box-sizing: border-box;
+  margin:0;
+  background-color:rgba(0, 0, 0, 0.936);
+  height: 100%;
+ }
+.gemini
+{
+  margin:2%;
+  font-size:20px;
+  font-weight: 600;
+  color:#c8c8c8;
+  display:flex;
+  justify-content: space-between;
+}
+
+.model
+{
+  background-color: #575b5f23;
+  border-radius: 25px;
+  width:100%;
+  height:35%;
+  padding-left:15%;
+  text-align:center;
+  font-size:14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.username{
+  background-color: rgb(12, 117, 52);
+  width:35px;
+  height:35px;
+  border-radius: 50%;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight:500;
+  color:white;
+}
+.app-container
+{
+  color:white;
+  display: block;
+  height:75vh;
+
+}
+.inputarea
+{
+  display:flex;
+  justify-content: center;
+  
+}
+.inputbox
+{  
+   max-width:700px;
+   width:100%;
+   padding:0.5%;  
+   margin:1%;
+   border-radius: 17px;
+   color:white;
+   border:1px solid white;
+   bottom:20px;
+   display:fixed;
+  bottom:20px;
+}
+.input
+{
+  padding:0.8%;
+}
+.tools
+{ 
+  display: flex;
+  margin:1%;
+  flex-direction: row;
+  justify-content: space-between;
+ 
+}
+.icons
+{  width:9%;
+  display:flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.mic
+{
+  cursor: pointer;
+}
+.down
+{width:50px;
+display:flex;
+}
+.bodycontainer
+{
+    display: flex;
+  height:100%;
+        overflow:auto;
+        padding: 20px;;
+        font-Size: 24px;
+ flex-direction: row;
+  gap: 12px;
+  color:white;
+  justify-content:center ;
+  font-size:100%;
+}
+.rightcontent
+{
+  display:flex;
+width:150px;
+justify-content: space-between;
+}
+.logo 
+{padding-top:4%;
+  width:15%;
+  height:55%
+  
+}
+.upgrade
+{  margin-top:1%;
+  font-size:17px;
+  font-weight: 400;
+  display:flex;
+  width:100px;
+  padding-top:2%;
+  justify-content: space-evenly;
+  background-color: rgba(255, 255, 255, 0.285);
+  border-radius:10px;
+  height:40%;
+  cursor: pointer;
+}
+.main{
+ height: 72vh;              /* Full screen height */
+  display: flex;
+  flex-direction: column;     /* Stack children vertically */
+  /* Optional: light background */
+  font-family: sans-serif;
+}
+.msg
+{
+  font-size: 20px;
+  font-size:28px;
+}
+.name{
+background: linear-gradient(90deg, #007cf0, #00dfd8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Optional for extra browser support */
+  background-clip: text;
+  font-weight: 700;
+  color: transparent;
+}
+.greet
+{
+  font-weight: 500;
+  font-size: 20px;
+}
+footer{
+  text-align: center;
+  color:white;
+  box-sizing: border-box;
+
+}
